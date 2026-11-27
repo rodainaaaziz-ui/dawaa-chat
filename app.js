@@ -82,7 +82,7 @@
 
   function setStatus(state) {
     el.statusDot.className = "dot" + (state === "busy" ? " busy" : DEMO ? " demo" : "");
-    el.statusText.textContent = state === "busy" ? "Typing…" : DEMO ? "Demo mode — no webhook set" : "Online";
+    el.statusText.textContent = state === "busy" ? "Typing…" : DEMO ? "" : "Online"; 
   }
 
   function save(msg) {
